@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<!--
+  BrightMart Sales Report — Jinja2 template (PROVIDED — do not change the variable names)
+
+  Variables your code must pass to this template (see src/report.py):
+    report_title        str
+    generated_on        str   e.g. "22 Dec 2026, 16:30"
+    prepared_by         str   your name
+    kpis                dict  keys: total_revenue, total_orders, avg_order_value,
+                                    unique_customers, cancellation_rate
+    top_products        list[dict]  keys: product_name, category, units_sold, revenue
+    category_summary    list[dict]  keys: category, orders, units_sold, revenue, revenue_share_pct
+    top_customers       list[dict]  keys: customer_name, city, orders, revenue
+    charts              dict  name -> base64-encoded PNG string
+                              names: monthly_revenue, category_revenue,
+                                     order_value_distribution, top_customers
+    insights            list[str]   at least 3 observations computed from the data
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ report_title }}</title>
+  <style>
+    :root { --ink:#1f2937; --muted:#6b7280; --line:#e5e7eb; --accent:#2563eb; --bg:#f9fafb; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--ink); background:var(--bg); }
+    main { max-width: 980px; margin: 0 auto; padding: 32px 24px 64px; }
+    header { border-bottom: 3px solid var(--accent); padding-bottom: 12px; margin-bottom: 24px; }
+    h1 { margin: 0 0 4px; font-size: 28px; }
+    h2 { font-size: 20px; margin: 36px 0 12px; }
+    .meta { color: var(--muted); font-size: 14px; }
+    .kpis { display:grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap:12px; }
+    .kpi { background:#fff; border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+    .kpi .label { color:var(--muted); font-size:13px; }
+    .kpi .value { font-size:22px; font-weight:600; margin-top:4px; font-variant-numeric: tabular-nums; }
+    table { width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--line); font-size:14px; }
+    th, td { padding:8px 12px; border-bottom:1px solid var(--line); text-align:left; }
+    th { background:#f3f4f6; font-weight:600; }
+    td.num, th.num { text-align:right; font-variant-numeric: tabular-nums; }
+    .charts { display:grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap:16px; }
+    figure { margin:0; background:#fff; border:1px solid var(--line); border-radius:10px; padding:8px; }
+    figure img { width:100%; height:auto; display:block; }
+    ul.insights li { margin-bottom:6px; }
+    footer { margin-top:48px; color:var(--muted); font-size:12px; text-align:center; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>{{ report_title }}</h1>
+    <div class="meta">Generated on {{ generated_on }} · Prepared by {{ prepared_by }}</div>
+  </header>
+
+  <h2>Key metrics</h2>
+  <section class="kpis">
+    <div class="kpi"><div class="label">Total revenue</div><div class="value">₹{{ "{:,.2f}".format(kpis.total_revenue) }}</div></div>
+    <div class="kpi"><div class="label">Valid orders</div><div class="value">{{ "{:,}".format(kpis.total_orders) }}</div></div>
+    <div class="kpi"><div class="label">Avg. order value</div><div class="value">₹{{ "{:,.2f}".format(kpis.avg_order_value) }}</div></div>
+    <div class="kpi"><div class="label">Active customers</div><div class="value">{{ kpis.unique_customers }}</div></div>
+    <div class="kpi"><div class="label">Cancelled / returned</div><div class="value">{{ kpis.cancellation_rate }}%</div></div>
+  </section>
+
+  <h2>Charts</h2>
+  <section class="charts">
+    {% for name, img in charts.items() %}
+    <figure><img src="data:image/png;base64,{{ img }}" alt="{{ name | replace('_', ' ') }}"></figure>
+    {% endfor %}
+  </section>
+
+  <h2>Top products</h2>
+  <table>
+    <thead><tr><th>#</th><th>Product</th><th>Category</th><th class="num">Units sold</th><th class="num">Revenue (₹)</th></tr></thead>
+    <tbody>
+    {% for p in top_products %}
+      <tr><td>{{ loop.index }}</td><td>{{ p.product_name }}</td><td>{{ p.category }}</td>
+          <td class="num">{{ p.units_sold }}</td><td class="num">{{ "{:,.2f}".format(p.revenue) }}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+
+  <h2>Revenue by category</h2>
+  <table>
+    <thead><tr><th>Category</th><th class="num">Orders</th><th class="num">Units</th><th class="num">Revenue (₹)</th><th class="num">Share</th></tr></thead>
+    <tbody>
+    {% for c in category_summary %}
+      <tr><td>{{ c.category }}</td><td class="num">{{ c.orders }}</td><td class="num">{{ c.units_sold }}</td>
+          <td class="num">{{ "{:,.2f}".format(c.revenue) }}</td><td class="num">{{ c.revenue_share_pct }}%</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+
+  <h2>Top customers</h2>
+  <table>
+    <thead><tr><th>#</th><th>Customer</th><th>City</th><th class="num">Orders</th><th class="num">Revenue (₹)</th></tr></thead>
+    <tbody>
+    {% for c in top_customers %}
+      <tr><td>{{ loop.index }}</td><td>{{ c.customer_name }}</td><td>{{ c.city }}</td>
+          <td class="num">{{ c.orders }}</td><td class="num">{{ "{:,.2f}".format(c.revenue) }}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+
+  <h2>Insights</h2>
+  <ul class="insights">
+    {% for line in insights %}<li>{{ line }}</li>{% endfor %}
+  </ul>
+
+  <footer>BrightMart is a fictional company. Data is synthetic and generated for assessment purposes only.</footer>
+</main>
+</body>
+</html>

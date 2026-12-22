@@ -1,0 +1,26 @@
+product_id,product_name,category,unit_price
+P01,Wireless Mouse,Electronics,799.0
+P02,Bluetooth Speaker,Electronics,2499.0
+P03,USB-C Charger,Electronics,1199.0
+P04,Noise Cancelling Headphones,Electronics,7999.0
+P05,Smart Watch,Electronics,5499.0
+P06,Mechanical Keyboard,Electronics,3499.0
+P07,Non-stick Frying Pan,Home,1299.0
+P08,Bedsheet Set,Home,1599.0
+P09,Table Lamp,Home,999.0
+P10,Storage Box (Set of 3),Home,699.0
+P11,Wall Clock,Home,849.0
+P12,Basmati Rice 5kg,Grocery,649.0
+P13,Olive Oil 1L,Grocery,899.0
+P14,Green Tea (100 bags),Grocery,399.0
+P15,Mixed Dry Fruits 500g,Grocery,749.0
+P16,Dark Chocolate Pack,Grocery,299.0
+P17,Cotton T-Shirt,Clothing,499.0
+P18,Denim Jeans,Clothing,1799.0
+P19,Running Shoes,Clothing,3299.0
+P20,Winter Jacket,Clothing,4499.0
+P21,Yoga Mat,Sports,999.0
+P22,Dumbbell Pair 5kg,Sports,1899.0
+P23,Cricket Bat,Sports,2799.0
+P24,Football,Sports,899.0
+P25,Cycling Helmet,Sports,1499.0

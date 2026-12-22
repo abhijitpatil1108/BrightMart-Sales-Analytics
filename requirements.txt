@@ -1,0 +1,8 @@
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+seaborn>=0.13        # optional — you may use it for charts
+jinja2>=3.1
+flask>=3.0
+gunicorn>=21.2       # production web server used by most hosting platforms
+pytest>=7.4

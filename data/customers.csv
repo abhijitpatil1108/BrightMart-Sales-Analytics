@@ -1,0 +1,201 @@
+customer_id,customer_name,email,city,segment,signup_date
+C001,Rohan Smith,rohan.smith1@yahoo.com,Kolkata,Small Business,2024-09-18
+C002,John Chatterjee,john.chatterjee2@brightmail.in,Kolkata,Consumer,2024-01-10
+C003,Sneha Taylor,sneha.taylor3@yahoo.com,Bengaluru,Consumer,2024-08-23
+C004,Pooja Wilson,pooja.wilson4@gmail.com,chennai,Consumer,2023-07-22
+C005,Rohan Clark,rohan.clark5@outlook.com,Hyderabad,Consumer,2024-07-22
+C006,Sneha Singh,sneha.singh6@gmail.com,hyderabad  ,Consumer,2024-11-04
+C007,Mia Mehta,mia.mehta7@brightmail.in,Bengaluru,Consumer,2023-05-19
+C008,Ananya Patel,ananya.patel8@outlook.com,hyderabad,Consumer,2023-04-28
+C009,Olivia Brown,olivia.brown9@brightmail.in,Pune,Consumer,2023-10-10
+C010,Rahul Brown,,Hyderabad,Corporate,2023-05-26
+C011,Olivia Nair,olivia.nair11@brightmail.in,Bengaluru,Consumer,2024-01-05
+C012,Pooja Rao,pooja.rao12@brightmail.in,Kolkata,Consumer,2024-02-17
+C013,Liam Verma,liam.verma13@outlook.com,Kolkata,Consumer,2024-03-16
+C014,Rahul Banerjee,rahul.banerjee14@gmail.com,Hyderabad,Consumer,2023-06-20
+C015,Priya Banerjee,priya.banerjee15@outlook.com,Hyderabad,Consumer,2024-01-04
+C016,Aditya Brown,aditya.brown16@yahoo.com,kolkata,Consumer,2023-01-17
+C017,Rohan Chatterjee,rohan.chatterjee17@gmail.com,Mumbai,Consumer,2024-11-15
+C018,Vikram Mehta,vikram.mehta18@outlook.com,Chennai,Consumer,2024-04-05
+C019,Karan Das,karan.das19@brightmail.in,Chennai,Small Business,2023-12-28
+C020,Kavya Smith,kavya.smith20@brightmail.in,Hyderabad,Small Business,2023-11-25
+C021,Rahul Gupta,rahul.gupta21@yahoo.com,Delhi,Consumer,2024-06-10
+C022,Pooja Wilson,pooja.wilson22@yahoo.com,Chennai,Consumer,2024-06-09
+C023,Aditya Verma,aditya.verma23gmail.com,Hyderabad,Consumer,2024-04-19
+C024,Aditya Iyer,aditya.iyer24@yahoo.com,Kolkata,Consumer,2024-05-09
+C025,Rahul Taylor,rahul.taylor25@yahoo.com,Chennai,Small Business,2023-09-11
+C026,Divya Banerjee,divya.banerjee26@yahoo.com,Kolkata,Consumer,2023-02-17
+C027,Pooja Taylor,pooja.taylor27@outlook.com,Hyderabad,Consumer,2023-12-12
+C028,Rahul Brown,,  Delhi ,Consumer,2023-11-17
+C029,Noah Das,noah29@mail,Chennai,Corporate,2024-02-09
+C030,John Chatterjee,john.chatterjee30@outlook.com,  Kolkata ,Consumer,2023-08-23
+C031,Kavya Sharma,kavya.sharma31@outlook.com,DELHI,Consumer,2023-09-28
+C032,Noah Reddy,noah.reddy32@brightmail.in,Bengaluru,Small Business,2024-03-29
+C033,Sneha Iyer,,bengaluru  ,Small Business,2023-08-07
+C034,Rohan Chatterjee,rohan.chatterjee34@gmail.com,Kolkata,Corporate,2024-10-14
+C035,Neha Das,neha.das35@outlook.com,kolkata,Consumer,2024-10-08
+C036,Aarav Taylor,aarav.taylor36@gmail.com,Kolkata,Consumer,2023-03-31
+C037,Noah Mehta,noah.mehta37@outlook.com,Mumbai,Corporate,2023-02-02
+C038,Meera Clark,meera.clark38@yahoo.com,Pune,Consumer,2023-04-16
+C039,Aarav Sharma,aarav39@mail,Delhi,Consumer,2024-05-09
+C040,Neha Banerjee,neha.banerjee40@gmail.com,hyderabad,Consumer,2023-01-19
+C041,Pooja Gupta,pooja.gupta41@gmail.com,Pune,Corporate,2023-10-18
+C042,Meera Das,meera.das42@brightmail.in,Pune,Consumer,2024-12-02
+C043,Vikram Joshi,vikram43@mail,Kolkata,Small Business,2024-06-12
+C044,Vikram Patel,vikram.patel44@outlook.com,bengaluru,Consumer,2024-08-10
+C045,Siddharth Rao,siddharth.rao45@gmail.com,Hyderabad,Consumer,2023-07-02
+C046,Liam Joshi,liam.joshi46@brightmail.in,Delhi,Consumer,2024-03-16
+C047,Aditya Gupta,aditya.gupta47@outlook.com,Bengaluru,Consumer,2023-07-20
+C048,Ava Chatterjee,ava.chatterjee48@brightmail.in,Pune,Consumer,2023-03-18
+C049,Priya Iyer,priya.iyer49@brightmail.in,  Mumbai ,Consumer,2024-11-05
+C050,Vikram Nair,vikram.nair50@yahoo.com,Bengaluru,Consumer,2023-03-26
+C051,Aarav Brown,aarav.brown51@gmail.com,Chennai,Consumer,2024-01-12
+C052,Ava Singh,ava.singh52@brightmail.in,Bengaluru,Consumer,2024-09-13
+C053,Priya Reddy,priya.reddy53@gmail.com,Delhi,Consumer,2024-11-23
+C054,Mia Singh,mia54@mail,Hyderabad,Small Business,2023-03-10
+C055,John Verma,john.verma55@brightmail.in,MUMBAI,Corporate,2024-10-20
+C056,Ava Joshi,ava.joshi56@outlook.com,Kolkata,Consumer,2024-06-23
+C057,Ava Wilson,ava.wilson57@brightmail.in,Chennai,Consumer,2023-10-09
+C058,Riya Banerjee,riya.banerjee58@yahoo.com,Mumbai,Consumer,2024-03-17
+C059,Liam Das,liam.das59@gmail.com,  Mumbai ,Small Business,2024-05-15
+C060,Rahul Wilson,rahul.wilson60@yahoo.com,BENGALURU,Corporate,2023-12-03
+C061,Arjun Brown,arjun.brown61@brightmail.in,kolkata,Consumer,2024-04-07
+C062,Rahul Patel,rahul.patel62@outlook.com,Kolkata,Consumer,2024-11-01
+C063,Nikhil Chatterjee,nikhil.chatterjee63gmail.com,Pune,Small Business,2024-01-17
+C064,Sneha Brown,sneha.brown64@yahoo.com,  Pune ,Consumer,2024-07-25
+C065,Olivia Chatterjee,olivia.chatterjee65gmail.com,Bengaluru,Consumer,2024-03-06
+C066,Nikhil Sharma,nikhil.sharma66@outlook.com,bengaluru,Corporate,2024-05-10
+C067,Neha Kapoor,neha.kapoor67@gmail.com,Hyderabad,Consumer,2024-11-10
+C068,Ananya Kapoor,ananya.kapoor68@outlook.com,Hyderabad,Consumer,2024-11-03
+C069,Liam Wilson,liam.wilson69@outlook.com,Hyderabad,Consumer,2023-07-17
+C070,Karan Clark,karan.clark70@gmail.com,Bengaluru,Corporate,2024-02-10
+C071,Sneha Patel,sneha.patel71@yahoo.com,Chennai,Small Business,2024-07-23
+C072,Siddharth Sharma,siddharth.sharma72@outlook.com,KOLKATA,Corporate,2023-11-06
+C073,Ananya Gupta,ananya.gupta73@gmail.com,Bengaluru,Corporate,2024-05-15
+C074,Aarav Banerjee,aarav.banerjee74@yahoo.com,Bengaluru,Small Business,2023-08-19
+C075,Liam Smith,liam75@mail,PUNE,Consumer,2023-10-13
+C076,Olivia Brown,olivia76@mail,Pune,Corporate,2024-04-30
+C077,Nikhil Verma,nikhil.verma77@brightmail.in,Mumbai,Corporate,2023-01-22
+C078,Kavya Brown,kavya.brown78@gmail.com,Chennai,Consumer,2023-07-30
+C079,Vikram Verma,vikram.verma79@brightmail.in,PUNE,Consumer,2024-08-08
+C080,Kavya Rao,kavya.rao80@brightmail.in,Hyderabad,Corporate,2023-03-29
+C081,Pooja Sharma,pooja.sharma81@gmail.com,chennai,Corporate,2023-04-02
+C082,Neha Verma,neha.verma82@brightmail.in,Hyderabad,Consumer,2024-08-16
+C083,Rohan Chatterjee,rohan.chatterjee83@outlook.com,Bengaluru,Consumer,2024-03-22
+C084,Priya Reddy,priya.reddy84@brightmail.in,Mumbai,Consumer,2023-10-28
+C085,Isha Clark,isha.clark85@outlook.com,Mumbai,Consumer,2024-07-26
+C086,Riya Reddy,riya.reddy86@brightmail.in,Chennai,Corporate,2023-11-02
+C087,Pooja Taylor,pooja.taylor87@yahoo.com,Chennai,Consumer,2024-01-07
+C088,Aditya Clark,aditya.clark88@gmail.com,Delhi,Corporate,2023-03-10
+C089,Aditya Joshi,aditya.joshi89@gmail.com,Hyderabad,Consumer,2023-10-26
+C090,Arjun Taylor,arjun.taylor90@gmail.com,Bengaluru,Consumer,2023-12-15
+C091,Karan Patel,karan.patel91@outlook.com,Chennai,Corporate,2024-04-18
+C092,Riya Das,riya.das92@outlook.com,Chennai,Consumer,2024-01-22
+C093,Noah Chatterjee,noah.chatterjee93@gmail.com,Hyderabad,Corporate,2024-11-03
+C094,Neha Reddy,neha.reddy94@yahoo.com,Bengaluru,Consumer,2023-10-08
+C095,Ethan Brown,ethan.brown95gmail.com,Mumbai,Consumer,2023-02-26
+C096,Emma Das,emma.das96@brightmail.in,BENGALURU,Consumer,2023-01-11
+C097,Noah Chatterjee,noah.chatterjee97@gmail.com,Kolkata,Small Business,2024-05-02
+C098,Rohan Clark,rohan.clark98@yahoo.com,hyderabad,Consumer,2023-08-16
+C099,John Taylor,,Chennai,Consumer,2024-04-12
+C100,Arjun Chatterjee,arjun.chatterjee100@gmail.com,Pune,Corporate,2024-11-02
+C101,Noah Clark,noah.clark101@outlook.com,Hyderabad,Corporate,2023-11-24
+C102,Isha Sharma,isha.sharma102@yahoo.com,Mumbai,Small Business,2024-11-01
+C103,Lucas Sharma,lucas.sharma103@gmail.com,Mumbai,Consumer,2023-08-02
+C104,Siddharth Sharma,siddharth.sharma104@gmail.com,Hyderabad,Corporate,2024-09-05
+C105,Aditya Rao,aditya.rao105@outlook.com,Hyderabad,Consumer,2023-02-12
+C106,Karan Taylor,karan.taylor106@brightmail.in,HYDERABAD,Consumer,2024-01-23
+C107,Aditya Taylor,aditya.taylor107@gmail.com,Delhi,Consumer,2024-09-12
+C108,Karan Singh,karan.singh108@gmail.com,Pune,Consumer,2024-12-29
+C109,Aarav Das,aarav.das109@yahoo.com,Chennai,Consumer,2023-01-19
+C110,Mia Gupta,,delhi,Corporate,2024-03-12
+C111,Rahul Chatterjee,rahul.chatterjee111@brightmail.in,bengaluru,Small Business,2024-10-03
+C112,Neha Chatterjee,neha.chatterjee112@outlook.com,Bengaluru,Corporate,2024-07-24
+C113,Ethan Brown,ethan.brown113@yahoo.com,chennai  ,Small Business,2024-12-02
+C114,Vikram Nair,vikram.nair114@brightmail.in,Chennai,Consumer,2024-07-01
+C115,Karan Singh,karan.singh115@brightmail.in,Pune,Small Business,2024-09-30
+C116,Kavya Banerjee,kavya.banerjee116@outlook.com,MUMBAI,Small Business,2023-03-03
+C117,Amit Banerjee,,Kolkata,Consumer,2024-08-23
+C118,Isha Taylor,isha.taylor118@outlook.com,HYDERABAD,Corporate,2024-04-24
+C119,Isha Brown,,Mumbai,Small Business,2024-10-24
+C120,Pooja Sharma,pooja.sharma120@yahoo.com,Bengaluru,Small Business,2024-05-09
+C121,Aarav Joshi,aarav.joshi121@outlook.com,Hyderabad,Small Business,2023-10-30
+C122,Mia Nair,mia.nair122@yahoo.com,  Kolkata ,Consumer,2023-10-17
+C123,Rahul Rao,rahul.rao123@gmail.com,HYDERABAD,Small Business,2023-11-25
+C124,Riya Nair,riya.nair124@outlook.com,kolkata  ,Corporate,2023-04-10
+C125,Divya Chatterjee,divya.chatterjee125@outlook.com,Pune,Consumer,2023-12-28
+C126,Ananya Mehta,ananya.mehta126gmail.com,Mumbai,Consumer,2023-09-14
+C127,Lucas Joshi,lucas.joshi127@yahoo.com,pune,Consumer,2023-11-03
+C128,Lucas Clark,lucas.clark128@yahoo.com,Mumbai,Small Business,2023-10-10
+C129,Meera Singh,meera.singh129@gmail.com,Chennai,Consumer,2024-03-07
+C130,Riya Nair,riya.nair130@yahoo.com,Pune,Consumer,2023-09-11
+C131,Kavya Smith,kavya.smith131@outlook.com,pune  ,Corporate,2023-11-17
+C132,Siddharth Nair,siddharth.nair132@brightmail.in,Hyderabad,Consumer,2023-07-14
+C133,Meera Gupta,meera.gupta133@yahoo.com,Hyderabad,Consumer,2024-11-28
+C134,Neha Taylor,neha134@mail,Delhi,Consumer,2024-12-01
+C135,Priya Clark,priya.clark135@yahoo.com,Delhi,Consumer,2024-07-30
+C136,Riya Mehta,riya.mehta136gmail.com,Chennai,Consumer,2024-10-17
+C137,Siddharth Mehta,siddharth.mehta137@gmail.com,DELHI,Consumer,2023-01-02
+C138,Ananya Gupta,ananya.gupta138@outlook.com,Delhi,Corporate,2023-01-22
+C139,Siddharth Brown,siddharth.brown139@gmail.com,Chennai,Corporate,2023-08-24
+C140,Kavya Das,kavya.das140@gmail.com,Pune,Consumer,2023-06-30
+C141,Sophia Chatterjee,sophia.chatterjee141@outlook.com,  Delhi ,Consumer,2023-02-04
+C142,Vikram Taylor,,Mumbai,Consumer,2023-05-18
+C143,Ananya Verma,ananya.verma143@outlook.com,Hyderabad,Small Business,2024-05-16
+C144,Neha Joshi,neha.joshi144@brightmail.in,Pune,Small Business,2024-07-18
+C145,Sophia Patel,sophia.patel145@yahoo.com,Pune,Corporate,2024-10-25
+C146,Vikram Das,vikram.das146@gmail.com,Delhi,Consumer,2024-03-14
+C147,Arjun Brown,,Hyderabad,Consumer,2023-02-27
+C148,Karan Rao,karan.rao148@outlook.com,Hyderabad,Small Business,2023-08-09
+C149,Vikram Patel,vikram149@mail,Mumbai,Consumer,2024-07-20
+C150,Olivia Singh,olivia.singh150@yahoo.com,pune  ,Consumer,2023-01-03
+C151,Aarav Mehta,aarav.mehta151@gmail.com,Pune,Corporate,2023-03-08
+C152,Sneha Nair,sneha.nair152gmail.com,Chennai,Corporate,2023-11-23
+C153,Ava Brown,,Chennai,Small Business,2023-02-07
+C154,Sophia Nair,sophia.nair154@gmail.com,Bengaluru,Corporate,2024-02-09
+C155,Isha Smith,isha.smith155@outlook.com,Pune,Consumer,2024-06-07
+C156,Lucas Sharma,lucas.sharma156@yahoo.com,Delhi,Small Business,2024-01-15
+C157,Aditya Rao,aditya.rao157@yahoo.com,mumbai  ,Consumer,2023-12-09
+C158,John Iyer,john.iyer158@brightmail.in,Mumbai,Corporate,2024-10-28
+C159,Arjun Joshi,arjun.joshi159@brightmail.in,bengaluru,Corporate,2023-10-29
+C160,Amit Smith,amit.smith160@yahoo.com,HYDERABAD,Corporate,2023-03-18
+C161,Mia Singh,mia.singh161@gmail.com,Hyderabad,Small Business,2023-11-11
+C162,Ava Mehta,ava.mehta162@brightmail.in,Chennai,Corporate,2024-10-09
+C163,Isha Patel,isha.patel163@outlook.com,  Chennai ,Consumer,2023-01-08
+C164,Rohan Iyer,rohan.iyer164@yahoo.com,Hyderabad,Corporate,2023-10-15
+C165,Ananya Sharma,ananya.sharma165@yahoo.com,Mumbai,Corporate,2024-06-14
+C166,Divya Wilson,divya.wilson166@yahoo.com,Pune,Consumer,2023-05-28
+C167,Sneha Kapoor,,kolkata  ,Corporate,2023-07-09
+C168,Siddharth Rao,siddharth168@mail,Mumbai,Corporate,2023-12-28
+C169,Kavya Das,kavya.das169@brightmail.in,pune  ,Small Business,2023-03-18
+C170,Divya Verma,divya.verma170@brightmail.in,Mumbai,Corporate,2023-08-11
+C171,Amit Chatterjee,amit.chatterjee171@outlook.com,Mumbai,Consumer,2024-01-16
+C172,Ananya Wilson,ananya.wilson172@outlook.com,Hyderabad,Consumer,2024-06-20
+C173,Rahul Gupta,rahul.gupta173@brightmail.in,  Mumbai ,Consumer,2023-02-01
+C174,Arjun Wilson,arjun174@mail,MUMBAI,Consumer,2023-10-08
+C175,Riya Banerjee,riya.banerjee175@gmail.com,PUNE,Small Business,2023-06-29
+C176,Emma Chatterjee,emma.chatterjee176@yahoo.com,Mumbai,Consumer,2024-06-09
+C177,Priya Taylor,priya.taylor177@gmail.com,Delhi,Consumer,2024-07-21
+C178,Neha Mehta,neha.mehta178@outlook.com,Kolkata,Small Business,2023-09-21
+C179,Rohan Kapoor,rohan.kapoor179@gmail.com,Delhi,Consumer,2023-04-30
+C180,Amit Wilson,amit180@mail,Mumbai,Corporate,2023-01-22
+C181,Mia Verma,mia.verma181@yahoo.com,Bengaluru,Small Business,2024-01-21
+C182,Vikram Brown,vikram.brown182@yahoo.com,  Hyderabad ,Consumer,2023-12-09
+C183,Vikram Patel,vikram.patel183@gmail.com,Hyderabad,Corporate,2023-02-11
+C184,Riya Smith,riya.smith184@gmail.com,Bengaluru,Consumer,2024-11-05
+C185,Pooja Patel,pooja.patel185@brightmail.in,Kolkata,Consumer,2024-10-03
+C186,Pooja Iyer,pooja.iyer186@yahoo.com,Mumbai,Corporate,2023-10-14
+C187,Mia Chatterjee,mia.chatterjee187@yahoo.com,Chennai,Small Business,2024-04-25
+C188,Neha Das,neha.das188@gmail.com,Pune,Consumer,2024-05-10
+C189,Sophia Nair,sophia.nair189@brightmail.in,Pune,Corporate,2023-07-22
+C190,Sneha Das,sneha.das190@outlook.com,Hyderabad,Consumer,2023-09-25
+C191,Liam Gupta,liam.gupta191@outlook.com,Pune,Corporate,2024-06-13
+C192,Aditya Das,aditya.das192@yahoo.com,Mumbai,Corporate,2023-11-18
+C193,Ananya Gupta,ananya.gupta193@outlook.com,Kolkata,Consumer,2023-08-11
+C194,Vikram Smith,vikram.smith194@brightmail.in,Pune,Consumer,2023-06-30
+C195,John Smith,john.smith195@gmail.com,  Chennai ,Consumer,2023-07-25
+C196,Lucas Singh,lucas.singh196@brightmail.in,Chennai,Corporate,2024-11-26
+C197,Nikhil Verma,nikhil.verma197@yahoo.com,Delhi,Consumer,2024-01-15
+C198,Amit Banerjee,amit.banerjee198@brightmail.in,  Delhi ,Small Business,2024-03-21
+C199,Pooja Das,pooja.das199@yahoo.com,Bengaluru,Consumer,2024-05-29
+C200,Noah Reddy,noah.reddy200@brightmail.in,delhi  ,Corporate,2024-11-05
